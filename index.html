@@ -176,6 +176,27 @@
   .jump-link:hover{border-color:var(--blue);color:var(--blue);transform:translateY(-2px)}
   #sample-making,#bulk-production{scroll-margin-top:96px}
 
+  /* ---------- advantages ---------- */
+  .advantages{background:var(--white);border-top:1px solid var(--line)}
+  #advantages,#why-windvivid,#factory-misconceptions{scroll-margin-top:96px}
+  .advantage-layout{
+    display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);
+    gap:clamp(40px,6vw,90px);padding-top:clamp(48px,6vw,80px);
+  }
+  .advantage-heading{
+    font-family:var(--font-display);font-weight:500;
+    font-size:clamp(24px,2.6vw,30px);line-height:1.3;
+    margin-bottom:28px;
+  }
+  .advantage-list{padding-left:24px;color:var(--ink-soft);font-size:16.5px}
+  .advantage-list li{padding-left:10px}
+  .advantage-list li + li{margin-top:28px}
+  .advantage-list li::marker{color:var(--blue);font-weight:600}
+  .advantage-list strong{color:var(--ink);font-weight:600}
+  .advantages .jump-link:focus-visible,
+  .advantages summary:focus-visible{outline:2px solid var(--blue);outline-offset:5px}
+  @media(max-width:900px){.advantage-layout{grid-template-columns:1fr}}
+
   /* ---------- services ---------- */
   .services{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .service{
@@ -315,6 +336,7 @@
     <nav aria-label="Main navigation" data-page-node-id="mdBuKu2x8O28A5BCh5zfXf">
       <ul data-page-node-id="LaES2lBifRgUyWPA398FR0">
         <li data-page-node-id="eaXAdOtxhOFcPoIl3FDAgN"><a href="#top" data-page-node-id="sdJvTKkRNJZFXTYrMKZznh">Story</a></li>
+        <li><a href="#advantages">Advantages</a></li>
         <li data-page-node-id="PSybaQfMTYOMaqyn3PRYRm"><a href="#services" data-page-node-id="WnQcLPaqLPPlc950cfO7jg">Services</a></li>
         <li data-page-node-id="64drfnN4xVlNeQpOGn3eaA"><a href="#results" data-page-node-id="RHGIxiFUoZi7J9a7TxSB8Q">Results</a></li>
       </ul>
@@ -351,7 +373,58 @@ But when wind moves,<br><em data-page-node-id="jcCixyiYQcFqtJ8bCpffso" style="ma
   
 
   
-</section><section class="services" id="services" data-page-node-id="ejpQeo7qbX4FKvI0tSjDKi">
+</section>
+
+<!-- ================= ADVANTAGES ================= -->
+<section class="advantages" id="advantages" aria-labelledby="advantages-title">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <h2 id="advantages-title">Advantages</h2>
+    </div>
+    <div class="service-jump">
+      <a class="jump-link" href="#why-windvivid">Why choose Windvivid</a>
+      <a class="jump-link" href="#factory-misconceptions">Explanation</a>
+    </div>
+
+    <div class="advantage-layout">
+      <div id="why-windvivid">
+        <h3 class="advantage-heading">Why choose Windvivid</h3>
+        <ol class="advantage-list">
+          <li><strong>One-stop service for garments, accessories, packaging &amp; shipping</strong> — your production is handled, so you can focus on your business.</li>
+          <li><strong>Fluent in English &amp; apparel</strong> — we don't just relay production needs accurately; we anticipate them for you.</li>
+          <li><strong>Double QC with real-time updates</strong> — factory self-check + our own re-inspection. Peace of mind guaranteed.</li>
+        </ol>
+      </div>
+
+      <div class="faq" id="factory-misconceptions">
+        <h3 class="advantage-heading">Explanation of Common Misconceptions About Factories</h3>
+        <details>
+          <summary>1. Factories work alone.<span class="icon" aria-hidden="true"></span></summary>
+          <div class="answer">They don't — factories cluster in industrial parks, each specializing in one area and collaborating closely. That's how Windvivid delivers one-stop service.</div>
+        </details>
+        <details>
+          <summary>2. Source factories are always cheapest.<span class="icon" aria-hidden="true"></span></summary>
+          <div class="answer">True only if you speak Chinese. If not, they can't understand you — and dedicated interpreters with real apparel expertise are rare and costly. Let alone relay production needs accurately. That's why many clients say their previous suppliers kept making mistakes. Factories would rather partner with Windvivid and focus purely on production.</div>
+        </details>
+        <details>
+          <summary>3. Bigger factories are better.<span class="icon" aria-hidden="true"></span></summary>
+          <div class="answer">The right factory size depends on your order volume. Mismatched capacity actually lowers efficiency. Windvivid matches you with the most suitable factory for your actual needs.</div>
+        </details>
+        <details>
+          <summary>4. Factories offer payment terms.<span class="icon" aria-hidden="true"></span></summary>
+          <div class="answer">Factories that allowed credit terms have already gone under. Those still standing won't go down that road again.</div>
+        </details>
+        <details>
+          <summary>5. Factories break down every cost step by step.<span class="icon" aria-hidden="true"></span></summary>
+          <div class="answer">They deeply regret ever doing so — too many died from it. No longer. Factories need to survive too.</div>
+        </details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="services" id="services" data-page-node-id="ejpQeo7qbX4FKvI0tSjDKi">
   <div class="wrap" data-page-node-id="iOdiGn9HmTvg6JnFp9Zxxl">
     <div class="section-head reveal in" data-page-node-id="UUbthsHy1Adp2tAE9lhcO0">
       <h2 data-page-node-id="4mpdogZUNPJjiPDunQMoak">Services</h2>
